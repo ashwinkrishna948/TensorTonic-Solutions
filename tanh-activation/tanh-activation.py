@@ -7,5 +7,7 @@ def tanh(x: list) -> np.ndarray:
     x1 = np.asarray(x,dtype=float)
     a = np.exp(x1)
     b = np.exp(-x1)
-    return (a-b)/(a+b)
+    num = a-b
+    den = a+b
+    return num/den 
     pass
